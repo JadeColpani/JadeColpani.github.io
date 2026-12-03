@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jade Colpani – Data and Digital Analytics</title>
+<meta name="description" content="Data and Digital Analytics consultant: measurement strategy, GTM and GA4 implementation, ads conversion tracking, tracking audits, dashboards and conversion analysis.">
+
+<!-- 1) Consent Mode v2 defaults: run BEFORE Google Tag Manager -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'denied',
+    wait_for_update: 500
+  });
+  (function () {
+    var states = {
+      accept_all: { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' },
+      analytics_only: { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' },
+      reject_all: { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' }
+    };
+    try {
+      var saved = JSON.parse(localStorage.getItem('jc_consent_v1'));
+      if (saved && states[saved.choice]) gtag('consent', 'update', states[saved.choice]);
+    } catch (e) {}
+  })();
+</script>
+
+<!-- 2) Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PNNGJ2ZK');</script>
+<!-- End Google Tag Manager -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNNGJ2ZK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="#top" class="brand"><span class="brand-mark" aria-hidden="true">JC</span><span class="brand-name">Jade Colpani</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#contact" class="btn btn-dark" data-cta="Contact me" data-cta-location="nav">Contact me</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section id="top" class="hero grid-bg">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="badge"><svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><circle cx="4" cy="4" r="4" fill="#2E6B5A"/></svg>event: 'hello_world' · Data and Digital Analytics</p>
+      <h1>Reliable data for <span style="color:#2E6B5A">better</span> <span style="color:#94502F">marketing decisions.</span></h1>
+      <p class="sub">I'm Jade, and I help companies plan, implement and audit their digital measurement: from tagging plans and GTM/GA4 setups to ad conversion tracking and the dashboards that turn it into decisions.</p>
+      <div class="btn-row">
+        <a href="#services" class="btn btn-primary" data-cta="See services" data-cta-location="hero">See services</a>
+        <a href="assets/jade-colpani-cv.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Download CV (PDF)</a>
+        <a href="https://www.linkedin.com/in/jade-dos-reis-colpani/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="dots" aria-hidden="true"></div>
+      <div class="arch" aria-hidden="true"></div>
+      <div class="ring" aria-hidden="true"></div>
+      <img class="portrait" src="assets/jade-portrait.png" alt="Portrait of Jade Colpani" width="460" height="540">
+      <div class="code-card" aria-hidden="true"><span class="k">dataLayer</span>.push({<br>&nbsp;&nbsp;event: <span class="s">'generate_lead'</span>,<br>&nbsp;&nbsp;form_id: <span class="s">'contact'</span>,<br>&nbsp;&nbsp;consent: <span class="s">'granted'</span><br>});</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap kpis" aria-label="Highlights">
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div><p class="label">experience_years</p><p class="num" style="color:#2E6B5A">4+</p><p class="desc">years in web tracking and analytics</p></div>
+      <svg width="64" height="40" viewBox="0 0 64 40" aria-hidden="true"><rect x="0" y="26" width="10" height="14" rx="2" fill="#C7DBD2"/><rect x="18" y="18" width="10" height="22" rx="2" fill="#9FC7B6"/><rect x="36" y="10" width="10" height="30" rx="2" fill="#5E9A86"/><rect x="54" y="0" width="10" height="40" rx="2" fill="#2E6B5A"/></svg>
+    </div>
+    <div class="kpi">
+      <div><p class="label">international_clients</p><p class="num" style="color:#94502F">15+</p><p class="desc">global brands trusted me with their data</p></div>
+      <svg width="64" height="40" viewBox="0 0 64 40" aria-hidden="true"><circle cx="14" cy="20" r="12" fill="#EBD7CB"/><circle cx="32" cy="20" r="12" fill="#D2A68C" opacity=".9"/><circle cx="50" cy="20" r="12" fill="#94502F" opacity=".9"/></svg>
+    </div>
+    <div class="kpi">
+      <div><p class="label">industries</p><p class="num" style="color:#2E6B5A">6</p><p class="desc">from banking and fintech to consumer goods</p></div>
+      <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="20" fill="none" stroke="#E3EDE8" stroke-width="10"/><circle cx="28" cy="28" r="20" fill="none" stroke="#2E6B5A" stroke-width="10" stroke-dasharray="42 84" transform="rotate(-90 28 28)"/><circle cx="28" cy="28" r="20" fill="none" stroke="#94502F" stroke-width="10" stroke-dasharray="30 96" stroke-dashoffset="-42" transform="rotate(-90 28 28)"/></svg>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap split about">
+  <div class="side">
+    <p class="eyebrow">// about</p>
+    <h2 class="h2">From people to data, with the business question first.</h2>
+  </div>
+  <div class="main">
+    <p>I'm a Data and Digital Analytics consultant, currently Head of Digital Analytics and Insights at a London-based agency. I've helped national and international companies in banking, fintech, beverages, consumer goods, real estate and toys build measurement they can trust.</p>
+    <p>My work covers the whole chain: measurement strategy, data layer design, GTM and GA4 implementation, audits, SQL in BigQuery and dashboards in Looker Studio, Power BI and QuickSight.</p>
+    <p>My first degree was in Social Work, which shaped how I listen to stakeholders and translate their questions into data. I also hold a degree in Systems Analysis and Development and I'm specializing in Machine Learning and AI.</p>
+    <div class="pills">
+      <span class="pill pill-g">Based in Brazil · Remote</span>
+      <span class="pill pill-b">Portuguese · English · Spanish</span>
+      <span class="pill pill-g">Open to freelance projects</span>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="band-white">
+  <div class="wrap services">
+    <div class="services-head">
+      <div><p class="eyebrow">// services</p><h2 class="h2">What I can do for your team</h2></div>
+      <p>Hire each service on its own or combine them into an end-to-end measurement project.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-top"><span class="icon icon-g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E6B5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3M9 11h6M9 15h4"/></svg></span><span class="id">01 · tagging_plan</span></div>
+        <h3>Measurement Strategy and Tagging Plans</h3>
+        <p>Turn business goals into KPIs, events and a data layer specification your developers can build without guesswork.</p>
+        <p class="deliv"><strong>Deliverables:</strong> measurement plan, data layer spec, naming conventions</p>
+        <button type="button" class="talk" data-service-id="tagging_plan">Talk about this service →</button>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon icon-b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94502F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="8" cy="8" r="1.5"/></svg></span><span class="id">02 · gtm_ga4_setup</span></div>
+        <h3>GTM and GA4 Implementation</h3>
+        <p>Tags, triggers and variables configured, tested and documented, with Consent Mode v2 from day one.</p>
+        <p class="deliv"><strong>Deliverables:</strong> GTM container, key events, QA report</p>
+        <button type="button" class="talk" data-service-id="gtm_ga4_setup">Talk about this service →</button>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon icon-g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E6B5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><span class="id">03 · ads_conversions</span></div>
+        <h3>Ads Conversion Tracking</h3>
+        <p>Google Ads and Meta conversions fed by the same events as GA4, deduplicated and consent-aware.</p>
+        <p class="deliv"><strong>Deliverables:</strong> conversion actions, Pixel and CAPI plan, validation checklist</p>
+        <button type="button" class="talk" data-service-id="ads_conversions">Talk about this service →</button>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon icon-b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94502F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M8 11l2 2 4-4"/></svg></span><span class="id">04 · tracking_audit</span></div>
+        <h3>Tracking Audits and Data QA</h3>
+        <p>Find duplicated events, broken attribution and personal data leaks, prioritized by severity and effort.</p>
+        <p class="deliv"><strong>Deliverables:</strong> audit report, developer tickets, re-test</p>
+        <button type="button" class="talk" data-service-id="tracking_audit">Talk about this service →</button>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon icon-g"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2E6B5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="id">05 · dashboards</span></div>
+        <h3>Dashboards and Reporting</h3>
+        <p>Executive and operational dashboards in Looker Studio, Power BI or QuickSight that answer the questions your team actually asks.</p>
+        <p class="deliv"><strong>Deliverables:</strong> dashboard, KPI definitions, handover session</p>
+        <button type="button" class="talk" data-service-id="dashboards">Talk about this service →</button>
+      </article>
+      <article class="card">
+        <div class="card-top"><span class="icon icon-b"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#94502F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></span><span class="id">06 · conversion_analysis</span></div>
+        <h3>Data and Conversion Analysis</h3>
+        <p>SQL in BigQuery, funnels, A/B test results and FullStory journeys to find where conversions are lost.</p>
+        <p class="deliv"><strong>Deliverables:</strong> analysis report, prioritized opportunities</p>
+        <button type="button" class="talk" data-service-id="conversion_analysis">Talk about this service →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="approach" class="dark">
+  <div class="wrap approach">
+    <p class="eyebrow" style="color:#E8B79A">// approach</p>
+    <h2 class="h2">Start with the decision, not the tag.</h2>
+    <div class="steps">
+      <div class="step"><p class="tag">step_01 · discover</p><h3>Understand the business</h3><p>Goals, KPIs and the questions the data must answer.</p></div>
+      <div class="step"><p class="tag">step_02 · plan</p><h3>Plan the measurement</h3><p>Events, parameters, data layer and consent, documented.</p></div>
+      <div class="step"><p class="tag">step_03 · build</p><h3>Implement and validate</h3><p>Build in GTM, test in Preview and DebugView, sign off with QA.</p></div>
+      <div class="step last"><p class="tag">step_04 · improve</p><h3>Analyze and improve</h3><p>Dashboards, analysis and monitoring that keep data trustworthy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="toolkit" class="wrap split">
+  <div class="side"><p class="eyebrow">// toolkit</p><h2 class="h2">Tools I work with every day</h2></div>
+  <div class="main">
+    <div class="tool-group"><p class="label">analytics_and_tags</p><div class="chips"><span class="chip">Google Analytics 4</span><span class="chip">Google Tag Manager</span><span class="chip">Consent Mode v2</span><span class="chip">FullStory</span></div></div>
+    <div class="tool-group"><p class="label">data_and_cloud</p><div class="chips"><span class="chip">SQL</span><span class="chip">BigQuery</span><span class="chip">AWS</span><span class="chip">Python</span><span class="chip">JavaScript</span></div></div>
+    <div class="tool-group"><p class="label">visualization</p><div class="chips"><span class="chip">Looker Studio</span><span class="chip">Power BI</span><span class="chip">QuickSight</span><span class="chip">Oracle Analytics Cloud</span></div></div>
+    <div class="tool-group"><p class="label">certifications</p><div class="chips"><span class="chip chip-cert">Google Analytics Certification</span><span class="chip chip-cert">FullStory Certification</span></div></div>
+  </div>
+</section>
+
+<section id="contact-section" class="band-white">
+  <div id="contact" class="wrap contact">
+    <div class="side">
+      <p class="eyebrow">// contact</p>
+      <h2 class="h2" style="margin-bottom:16px">Let's talk about your data.</h2>
+      <p class="lead" style="margin:0 0 24px">Tell me what you need to measure or fix. I usually reply within two business days.</p>
+      <div class="links-row">
+        <a href="https://www.linkedin.com/in/jade-dos-reis-colpani/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/JadeColpani" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/jade-colpani-cv.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+      </div>
+    </div>
+    <form id="contact-form" class="form" novalidate>
+      <label>Name<input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required></label>
+      <label>Work e-mail<input id="email" name="email" type="email" autocomplete="email" placeholder="name@company.com" required></label>
+      <label>Company (optional)<input name="company" type="text" autocomplete="organization" placeholder="Company name"></label>
+      <label>Service of interest
+        <select id="service" name="service">
+          <option value="tagging_plan">Measurement Strategy and Tagging Plans</option>
+          <option value="gtm_ga4_setup" selected>GTM and GA4 Implementation</option>
+          <option value="ads_conversions">Ads Conversion Tracking</option>
+          <option value="tracking_audit">Tracking Audits and Data QA</option>
+          <option value="dashboards">Dashboards and Reporting</option>
+          <option value="conversion_analysis">Data and Conversion Analysis</option>
+          <option value="other">Something else</option>
+        </select>
+      </label>
+      <label class="full">Message<textarea name="message" rows="5" placeholder="What would you like to measure or improve?" required></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+      <input type="hidden" name="_subject" value="New contact from jadecolpani.github.io">
+      <div id="form-msg" class="form-msg full" role="status" aria-live="polite"></div>
+      <div class="form-foot full">
+        <p>Your details are used only to reply to this message and are never sent to analytics tools. See the <a href="privacy.html">privacy notice</a>.</p>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <span>© 2026 Jade Colpani</span>
+    <span class="mono">This site measures itself with GTM and GA4, based on your consent · <a href="privacy.html">Privacy</a> · <button type="button" class="linklike" data-open-consent>Cookie settings</button></span>
+  </div>
+</footer>
+
+<div id="consent" class="consent" role="dialog" aria-labelledby="consent-title" hidden>
+  <h2 id="consent-title">Your privacy choices</h2>
+  <p>I use cookies to understand how this site is used (Google Analytics) and to measure ad campaigns. Nothing is stored until you choose. You can change your choice any time in Cookie settings. <a href="privacy.html">Learn more</a>.</p>
+  <div class="btn-row">
+    <button type="button" class="btn btn-primary" data-consent="accept_all">Accept all</button>
+    <button type="button" class="btn btn-ghost" data-consent="analytics_only">Analytics only</button>
+    <button type="button" class="btn btn-ghost" data-consent="reject_all">Reject</button>
+  </div>
+</div>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

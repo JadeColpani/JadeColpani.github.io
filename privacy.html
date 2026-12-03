@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy notice – Jade Colpani</title>
+<meta name="robots" content="noindex">
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500 });
+  (function () {
+    var states = {
+      accept_all: { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' },
+      analytics_only: { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' },
+      reject_all: { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' }
+    };
+    try { var s = JSON.parse(localStorage.getItem('jc_consent_v1')); if (s && states[s.choice]) gtag('consent', 'update', states[s.choice]); } catch (e) {}
+  })();
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PNNGJ2ZK');</script>
+<!-- End Google Tag Manager -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PNNGJ2ZK"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">JC</span><span class="brand-name">Jade Colpani</span></a>
+    <div class="nav-links"><a href="index.html">Back to home</a></div>
+  </nav>
+</header>
+
+<main class="wrap prose">
+  <h1>Privacy notice</h1>
+  <p class="mono" style="font-size:13px">Last updated: December 2026</p>
+
+  <h2>Who is responsible</h2>
+  <p>This is the personal website of Jade dos Reis Colpani. For any privacy question or request, use the contact form on the home page or reach me on <a href="https://www.linkedin.com/in/jade-dos-reis-colpani/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+
+  <h2>What is collected and why</h2>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>Tool</th><th>Basis</th></tr></thead>
+    <tbody>
+      <tr><td>Name, e-mail, company and message you send in the contact form</td><td>Reply to your message</td><td>Formspree (form delivery to my inbox)</td><td>Your request</td></tr>
+      <tr><td>Pages viewed, clicks on buttons and links, device and approximate location (no name or e-mail)</td><td>Understand how the site is used</td><td>Google Tag Manager and Google Analytics 4</td><td>Your consent</td></tr>
+      <tr><td>Advertising measurement identifiers</td><td>Measure ad campaigns, if any run</td><td>Google Ads and Meta (currently not active)</td><td>Your consent</td></tr>
+    </tbody>
+  </table>
+  <p>Contact form data is never sent to Google Analytics, Google Ads or Meta.</p>
+
+  <h2>Cookies and your choices</h2>
+  <p>This site uses Google Consent Mode v2. Until you make a choice, no analytics or advertising cookies are stored; Google tags may send cookieless signals that do not identify you. You can choose <strong>Accept all</strong>, <strong>Analytics only</strong> or <strong>Reject</strong>, and change your choice at any time:</p>
+  <p><button type="button" class="btn btn-ghost" data-open-consent>Open cookie settings</button></p>
+  <p>Your choice is stored in your browser (local storage) so the banner does not appear on every visit.</p>
+
+  <h2>Retention</h2>
+  <p>Google Analytics data is kept for 14 months. Contact messages are kept only as long as needed to handle the conversation.</p>
+
+  <h2>Your rights</h2>
+  <p>Under Brazil's LGPD (and the GDPR where applicable) you can ask to access, correct or delete your data, or withdraw consent. Send the request through the contact form.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot"><span>© 2026 Jade Colpani</span><span class="mono"><a href="index.html">Home</a></span></div>
+</footer>
+
+<div id="consent" class="consent" role="dialog" aria-labelledby="consent-title" hidden>
+  <h2 id="consent-title">Your privacy choices</h2>
+  <p>I use cookies to understand how this site is used (Google Analytics) and to measure ad campaigns. Nothing is stored until you choose.</p>
+  <div class="btn-row">
+    <button type="button" class="btn btn-primary" data-consent="accept_all">Accept all</button>
+    <button type="button" class="btn btn-ghost" data-consent="analytics_only">Analytics only</button>
+    <button type="button" class="btn btn-ghost" data-consent="reject_all">Reject</button>
+  </div>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>
